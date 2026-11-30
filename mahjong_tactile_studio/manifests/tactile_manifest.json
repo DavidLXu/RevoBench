@@ -1,0 +1,7576 @@
+{
+  "optical_contact_model": {
+    "id": "physical_geometry_optical_intervals_v1_candidate",
+    "targets": {
+      "mahjong_tile": {
+        "path": "/World/envs/env_0/MahjongTile",
+        "geometry_file": "optical_geometry/mahjong_tile.json",
+        "sha256": "c59a70c02418fdd5ff4213b83d9c0cef2e7a9295291b5ae2536140ede5abf149",
+        "convex_hulls": 1,
+        "cylinders": 0,
+        "sdf_source_surface": false
+      }
+    },
+    "sdf_scope": "Watertight authored SDF source surface, not discrete PhysX SDF grid"
+  },
+  "robot_usd": "assets/robots/revotron/brainco_mt/runtime/revotron_mt_newlook_fisheye.usd",
+  "robot_usd_sha256": "139502ac79520c784404cd0d0b900a3a4f64918594ca78e2f6ac2792e501d7d7",
+  "marker_layout": "outputs/mahjong_tactile_studio_20261129/thumb_fixed_asset_root/sensors/right/marker_positions/vitai_4fingers/marker_positions.npz",
+  "marker_layout_sha256": "abd43618b631dd17f9b4e26e41898e7997d6e2ad6e0ab6e9de95bb926630b1ab",
+  "replay_source": "outputs/mahjong_draw_run/replay.npz",
+  "tile_dimensions_m": [
+    0.03,
+    0.04,
+    0.02
+  ],
+  "finger_order": [
+    "middle",
+    "index",
+    "ring",
+    "pinky",
+    "thumb"
+  ],
+  "events_processed": [
+    0,
+    1,
+    6,
+    11,
+    15
+  ],
+  "film_frames_saved": 638,
+  "total_elapsed_sec": 416.41,
+  "events": {
+    "0": {
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "start_tick": 30,
+      "end_tick": 930,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1",
+      "elapsed_sec": 53.51,
+      "fingers": {
+        "middle": {
+          "contact_ticks": 0,
+          "max_depth_mm": 0.0,
+          "peak_depth_local_tick": 0,
+          "max_active_pixels": 0,
+          "max_marker_disp_mm": 0.0,
+          "max_marker_shear_mm": 0.0,
+          "max_marker_normal_mm": 0.0,
+          "peak_marker_local_tick": 0,
+          "valid_markers": 86
+        },
+        "index": {
+          "contact_ticks": 440,
+          "max_depth_mm": 0.4838732182979584,
+          "peak_depth_local_tick": 749,
+          "max_active_pixels": 8627,
+          "max_marker_disp_mm": 0.07460317015647888,
+          "max_marker_shear_mm": 0.07458271086215973,
+          "max_marker_normal_mm": 0.009317447431385517,
+          "peak_marker_local_tick": 150,
+          "valid_markers": 86
+        },
+        "ring": {
+          "contact_ticks": 0,
+          "max_depth_mm": 0.0,
+          "peak_depth_local_tick": 0,
+          "max_active_pixels": 0,
+          "max_marker_disp_mm": 0.0,
+          "max_marker_shear_mm": 0.0,
+          "max_marker_normal_mm": 0.0,
+          "peak_marker_local_tick": 0,
+          "valid_markers": 86
+        },
+        "pinky": {
+          "contact_ticks": 0,
+          "max_depth_mm": 0.0,
+          "peak_depth_local_tick": 0,
+          "max_active_pixels": 0,
+          "max_marker_disp_mm": 0.0,
+          "max_marker_shear_mm": 0.0,
+          "max_marker_normal_mm": 0.0,
+          "peak_marker_local_tick": 0,
+          "valid_markers": 85
+        },
+        "thumb": {
+          "contact_ticks": 405,
+          "max_depth_mm": 0.4546893835067749,
+          "peak_depth_local_tick": 770,
+          "max_active_pixels": 7676,
+          "max_marker_disp_mm": 0.11475517600774765,
+          "max_marker_shear_mm": 0.11456478387117386,
+          "max_marker_normal_mm": 0.0069917975924909115,
+          "peak_marker_local_tick": 770,
+          "valid_markers": 87
+        }
+      }
+    },
+    "1": {
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "start_tick": 930,
+      "end_tick": 1830,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1",
+      "elapsed_sec": 52.17,
+      "fingers": {
+        "middle": {
+          "contact_ticks": 0,
+          "max_depth_mm": 0.0,
+          "peak_depth_local_tick": 0,
+          "max_active_pixels": 0,
+          "max_marker_disp_mm": 0.0,
+          "max_marker_shear_mm": 0.0,
+          "max_marker_normal_mm": 0.0,
+          "peak_marker_local_tick": 0,
+          "valid_markers": 86
+        },
+        "index": {
+          "contact_ticks": 439,
+          "max_depth_mm": 0.5487362146377563,
+          "peak_depth_local_tick": 767,
+          "max_active_pixels": 8630,
+          "max_marker_disp_mm": 0.07463250309228897,
+          "max_marker_shear_mm": 0.07461199909448624,
+          "max_marker_normal_mm": 0.026491694152355194,
+          "peak_marker_local_tick": 150,
+          "valid_markers": 86
+        },
+        "ring": {
+          "contact_ticks": 0,
+          "max_depth_mm": 0.0,
+          "peak_depth_local_tick": 0,
+          "max_active_pixels": 0,
+          "max_marker_disp_mm": 0.0,
+          "max_marker_shear_mm": 0.0,
+          "max_marker_normal_mm": 0.0,
+          "peak_marker_local_tick": 0,
+          "valid_markers": 86
+        },
+        "pinky": {
+          "contact_ticks": 0,
+          "max_depth_mm": 0.0,
+          "peak_depth_local_tick": 0,
+          "max_active_pixels": 0,
+          "max_marker_disp_mm": 0.0,
+          "max_marker_shear_mm": 0.0,
+          "max_marker_normal_mm": 0.0,
+          "peak_marker_local_tick": 0,
+          "valid_markers": 85
+        },
+        "thumb": {
+          "contact_ticks": 402,
+          "max_depth_mm": 0.41178053617477417,
+          "peak_depth_local_tick": 785,
+          "max_active_pixels": 7393,
+          "max_marker_disp_mm": 0.1012469008564949,
+          "max_marker_shear_mm": 0.10124070197343826,
+          "max_marker_normal_mm": 0.0029638861306011677,
+          "peak_marker_local_tick": 785,
+          "valid_markers": 87
+        }
+      }
+    },
+    "6": {
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "start_tick": 4640,
+      "end_tick": 5145,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0",
+      "elapsed_sec": 31.49,
+      "fingers": {
+        "middle": {
+          "contact_ticks": 191,
+          "max_depth_mm": 0.6165597438812256,
+          "peak_depth_local_tick": 212,
+          "max_active_pixels": 12212,
+          "max_marker_disp_mm": 0.19911430776119232,
+          "max_marker_shear_mm": 0.19911423325538635,
+          "max_marker_normal_mm": 0.005997102241963148,
+          "peak_marker_local_tick": 212,
+          "valid_markers": 86
+        },
+        "index": {
+          "contact_ticks": 72,
+          "max_depth_mm": 0.3578876852989197,
+          "peak_depth_local_tick": 100,
+          "max_active_pixels": 5326,
+          "max_marker_disp_mm": 0.05829183757305145,
+          "max_marker_shear_mm": 0.05829183757305145,
+          "max_marker_normal_mm": 0.0013988296268507838,
+          "peak_marker_local_tick": 209,
+          "valid_markers": 86
+        },
+        "ring": {
+          "contact_ticks": 0,
+          "max_depth_mm": 0.0,
+          "peak_depth_local_tick": 0,
+          "max_active_pixels": 0,
+          "max_marker_disp_mm": 0.0,
+          "max_marker_shear_mm": 0.0,
+          "max_marker_normal_mm": 0.0,
+          "peak_marker_local_tick": 0,
+          "valid_markers": 86
+        },
+        "pinky": {
+          "contact_ticks": 0,
+          "max_depth_mm": 0.0,
+          "peak_depth_local_tick": 0,
+          "max_active_pixels": 0,
+          "max_marker_disp_mm": 0.0,
+          "max_marker_shear_mm": 0.0,
+          "max_marker_normal_mm": 0.0,
+          "peak_marker_local_tick": 0,
+          "valid_markers": 85
+        },
+        "thumb": {
+          "contact_ticks": 188,
+          "max_depth_mm": 0.27193689346313477,
+          "peak_depth_local_tick": 205,
+          "max_active_pixels": 5074,
+          "max_marker_disp_mm": 0.04992502182722092,
+          "max_marker_shear_mm": 0.04992501065135002,
+          "max_marker_normal_mm": 0.001384246745146811,
+          "peak_marker_local_tick": 205,
+          "valid_markers": 87
+        }
+      }
+    },
+    "11": {
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "start_tick": 8350,
+      "end_tick": 9250,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1",
+      "elapsed_sec": 55.52,
+      "fingers": {
+        "middle": {
+          "contact_ticks": 0,
+          "max_depth_mm": 0.0,
+          "peak_depth_local_tick": 0,
+          "max_active_pixels": 0,
+          "max_marker_disp_mm": 0.0,
+          "max_marker_shear_mm": 0.0,
+          "max_marker_normal_mm": 0.0,
+          "peak_marker_local_tick": 0,
+          "valid_markers": 86
+        },
+        "index": {
+          "contact_ticks": 436,
+          "max_depth_mm": 0.5631213784217834,
+          "peak_depth_local_tick": 766,
+          "max_active_pixels": 8535,
+          "max_marker_disp_mm": 0.1006484255194664,
+          "max_marker_shear_mm": 0.09575960785150528,
+          "max_marker_normal_mm": 0.03098713979125023,
+          "peak_marker_local_tick": 793,
+          "valid_markers": 86
+        },
+        "ring": {
+          "contact_ticks": 0,
+          "max_depth_mm": 0.0,
+          "peak_depth_local_tick": 0,
+          "max_active_pixels": 0,
+          "max_marker_disp_mm": 0.0,
+          "max_marker_shear_mm": 0.0,
+          "max_marker_normal_mm": 0.0,
+          "peak_marker_local_tick": 0,
+          "valid_markers": 86
+        },
+        "pinky": {
+          "contact_ticks": 0,
+          "max_depth_mm": 0.0,
+          "peak_depth_local_tick": 0,
+          "max_active_pixels": 0,
+          "max_marker_disp_mm": 0.0,
+          "max_marker_shear_mm": 0.0,
+          "max_marker_normal_mm": 0.0,
+          "peak_marker_local_tick": 0,
+          "valid_markers": 85
+        },
+        "thumb": {
+          "contact_ticks": 439,
+          "max_depth_mm": 0.42798078060150146,
+          "peak_depth_local_tick": 420,
+          "max_active_pixels": 6066,
+          "max_marker_disp_mm": 0.07085774093866348,
+          "max_marker_shear_mm": 0.07084281742572784,
+          "max_marker_normal_mm": 0.0027478686533868313,
+          "peak_marker_local_tick": 781,
+          "valid_markers": 87
+        }
+      }
+    },
+    "15": {
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "start_tick": 10765,
+      "end_tick": 11270,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0",
+      "elapsed_sec": 31.23,
+      "fingers": {
+        "middle": {
+          "contact_ticks": 188,
+          "max_depth_mm": 0.5716113448143005,
+          "peak_depth_local_tick": 387,
+          "max_active_pixels": 9461,
+          "max_marker_disp_mm": 0.14886943995952606,
+          "max_marker_shear_mm": 0.14886513352394104,
+          "max_marker_normal_mm": 0.002239801688119769,
+          "peak_marker_local_tick": 387,
+          "valid_markers": 86
+        },
+        "index": {
+          "contact_ticks": 232,
+          "max_depth_mm": 0.4309042990207672,
+          "peak_depth_local_tick": 100,
+          "max_active_pixels": 5099,
+          "max_marker_disp_mm": 0.06777563691139221,
+          "max_marker_shear_mm": 0.0677718073129654,
+          "max_marker_normal_mm": 0.0021301121450960636,
+          "peak_marker_local_tick": 100,
+          "valid_markers": 86
+        },
+        "ring": {
+          "contact_ticks": 0,
+          "max_depth_mm": 0.0,
+          "peak_depth_local_tick": 0,
+          "max_active_pixels": 0,
+          "max_marker_disp_mm": 0.0,
+          "max_marker_shear_mm": 0.0,
+          "max_marker_normal_mm": 0.0,
+          "peak_marker_local_tick": 0,
+          "valid_markers": 86
+        },
+        "pinky": {
+          "contact_ticks": 0,
+          "max_depth_mm": 0.0,
+          "peak_depth_local_tick": 0,
+          "max_active_pixels": 0,
+          "max_marker_disp_mm": 0.0,
+          "max_marker_shear_mm": 0.0,
+          "max_marker_normal_mm": 0.0,
+          "peak_marker_local_tick": 0,
+          "valid_markers": 85
+        },
+        "thumb": {
+          "contact_ticks": 183,
+          "max_depth_mm": 0.22056978940963745,
+          "peak_depth_local_tick": 207,
+          "max_active_pixels": 4640,
+          "max_marker_disp_mm": 0.036738015711307526,
+          "max_marker_shear_mm": 0.036737967282533646,
+          "max_marker_normal_mm": 0.0009291296009905636,
+          "peak_marker_local_tick": 207,
+          "valid_markers": 87
+        }
+      }
+    }
+  },
+  "film_meta": [
+    {
+      "film_frame": 0,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 30,
+      "local_tick": 0,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 1,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 32,
+      "local_tick": 2,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 2,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 35,
+      "local_tick": 5,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 3,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 37,
+      "local_tick": 7,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 4,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 39,
+      "local_tick": 9,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 5,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 41,
+      "local_tick": 11,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 6,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 44,
+      "local_tick": 14,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 7,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 46,
+      "local_tick": 16,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 8,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 48,
+      "local_tick": 18,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 9,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 51,
+      "local_tick": 21,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 10,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 53,
+      "local_tick": 23,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 11,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 55,
+      "local_tick": 25,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 12,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 57,
+      "local_tick": 27,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 13,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 60,
+      "local_tick": 30,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 14,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 62,
+      "local_tick": 32,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 15,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 64,
+      "local_tick": 34,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 16,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 67,
+      "local_tick": 37,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 17,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 69,
+      "local_tick": 39,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 18,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 71,
+      "local_tick": 41,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 19,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 73,
+      "local_tick": 43,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 20,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 76,
+      "local_tick": 46,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 21,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 78,
+      "local_tick": 48,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 22,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 80,
+      "local_tick": 50,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 23,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 83,
+      "local_tick": 53,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 24,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 85,
+      "local_tick": 55,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 25,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 87,
+      "local_tick": 57,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 26,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 90,
+      "local_tick": 60,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 27,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 92,
+      "local_tick": 62,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 28,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 94,
+      "local_tick": 64,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 29,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 96,
+      "local_tick": 66,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 30,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 99,
+      "local_tick": 69,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 31,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 101,
+      "local_tick": 71,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 32,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 103,
+      "local_tick": 73,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 33,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 106,
+      "local_tick": 76,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 34,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 108,
+      "local_tick": 78,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 35,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 110,
+      "local_tick": 80,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 36,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 112,
+      "local_tick": 82,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 37,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 115,
+      "local_tick": 85,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 38,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 117,
+      "local_tick": 87,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 39,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 119,
+      "local_tick": 89,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 40,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 122,
+      "local_tick": 92,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 41,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 124,
+      "local_tick": 94,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 42,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 126,
+      "local_tick": 96,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 43,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 128,
+      "local_tick": 98,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 44,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 131,
+      "local_tick": 101,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 45,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 133,
+      "local_tick": 103,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 46,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 135,
+      "local_tick": 105,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 47,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 138,
+      "local_tick": 108,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 48,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 140,
+      "local_tick": 110,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 49,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 142,
+      "local_tick": 112,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 50,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 144,
+      "local_tick": 114,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 51,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 147,
+      "local_tick": 117,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 52,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 149,
+      "local_tick": 119,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 53,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 151,
+      "local_tick": 121,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 54,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 154,
+      "local_tick": 124,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 55,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 156,
+      "local_tick": 126,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 56,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 158,
+      "local_tick": 128,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 57,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 160,
+      "local_tick": 130,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 58,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 163,
+      "local_tick": 133,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 59,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 165,
+      "local_tick": 135,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 60,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 167,
+      "local_tick": 137,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 61,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 170,
+      "local_tick": 140,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 62,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 172,
+      "local_tick": 142,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 63,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 174,
+      "local_tick": 144,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 64,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 177,
+      "local_tick": 147,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 65,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 179,
+      "local_tick": 149,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 66,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 181,
+      "local_tick": 151,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 67,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 183,
+      "local_tick": 153,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 68,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 186,
+      "local_tick": 156,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 69,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 188,
+      "local_tick": 158,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 70,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 190,
+      "local_tick": 160,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 71,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 193,
+      "local_tick": 163,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 72,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 195,
+      "local_tick": 165,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 73,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 197,
+      "local_tick": 167,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 74,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 199,
+      "local_tick": 169,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 75,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 202,
+      "local_tick": 172,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 76,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 204,
+      "local_tick": 174,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 77,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 206,
+      "local_tick": 176,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 78,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 209,
+      "local_tick": 179,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 79,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 211,
+      "local_tick": 181,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 80,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 213,
+      "local_tick": 183,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 81,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 215,
+      "local_tick": 185,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 82,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 218,
+      "local_tick": 188,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 83,
+      "shot": "orbit",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 220,
+      "local_tick": 190,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 84,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 221,
+      "local_tick": 191,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 85,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 223,
+      "local_tick": 193,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 86,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 226,
+      "local_tick": 196,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 87,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 228,
+      "local_tick": 198,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 88,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 231,
+      "local_tick": 201,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 89,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 233,
+      "local_tick": 203,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 90,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 236,
+      "local_tick": 206,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 91,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 238,
+      "local_tick": 208,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 92,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 240,
+      "local_tick": 210,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 93,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 243,
+      "local_tick": 213,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 94,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 245,
+      "local_tick": 215,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 95,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 248,
+      "local_tick": 218,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 96,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 250,
+      "local_tick": 220,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 97,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 253,
+      "local_tick": 223,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 98,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 255,
+      "local_tick": 225,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 99,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 257,
+      "local_tick": 227,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 100,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 260,
+      "local_tick": 230,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 101,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 262,
+      "local_tick": 232,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 102,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 265,
+      "local_tick": 235,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 103,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 267,
+      "local_tick": 237,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 104,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 270,
+      "local_tick": 240,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 105,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 272,
+      "local_tick": 242,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 106,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 275,
+      "local_tick": 245,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 107,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 277,
+      "local_tick": 247,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 108,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 279,
+      "local_tick": 249,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 109,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 282,
+      "local_tick": 252,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 110,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 284,
+      "local_tick": 254,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 111,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 287,
+      "local_tick": 257,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 112,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 289,
+      "local_tick": 259,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 113,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 292,
+      "local_tick": 262,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 114,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 294,
+      "local_tick": 264,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 115,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 296,
+      "local_tick": 266,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 116,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 299,
+      "local_tick": 269,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 117,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 301,
+      "local_tick": 271,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 118,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 304,
+      "local_tick": 274,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 119,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 306,
+      "local_tick": 276,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 120,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 309,
+      "local_tick": 279,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 121,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 311,
+      "local_tick": 281,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 122,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 313,
+      "local_tick": 283,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 123,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 316,
+      "local_tick": 286,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 124,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 318,
+      "local_tick": 288,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 125,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 321,
+      "local_tick": 291,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 126,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 323,
+      "local_tick": 293,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 127,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 326,
+      "local_tick": 296,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 128,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 328,
+      "local_tick": 298,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 129,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 330,
+      "local_tick": 300,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 130,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 333,
+      "local_tick": 303,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 131,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 335,
+      "local_tick": 305,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 132,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 338,
+      "local_tick": 308,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 133,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 340,
+      "local_tick": 310,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 134,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 343,
+      "local_tick": 313,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 135,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 345,
+      "local_tick": 315,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 136,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 348,
+      "local_tick": 318,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 137,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 350,
+      "local_tick": 320,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 138,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 352,
+      "local_tick": 322,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 139,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 355,
+      "local_tick": 325,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 140,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 357,
+      "local_tick": 327,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 141,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 360,
+      "local_tick": 330,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 142,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 362,
+      "local_tick": 332,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 143,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 365,
+      "local_tick": 335,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 144,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 367,
+      "local_tick": 337,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 145,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 369,
+      "local_tick": 339,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 146,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 372,
+      "local_tick": 342,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 147,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 374,
+      "local_tick": 344,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 148,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 377,
+      "local_tick": 347,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 149,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 379,
+      "local_tick": 349,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 150,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 382,
+      "local_tick": 352,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 151,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 384,
+      "local_tick": 354,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 152,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 386,
+      "local_tick": 356,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 153,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 389,
+      "local_tick": 359,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 154,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 391,
+      "local_tick": 361,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 155,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 394,
+      "local_tick": 364,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 156,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 396,
+      "local_tick": 366,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 157,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 399,
+      "local_tick": 369,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 158,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 401,
+      "local_tick": 371,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 159,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 403,
+      "local_tick": 373,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 160,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 406,
+      "local_tick": 376,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 161,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 408,
+      "local_tick": 378,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 162,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 411,
+      "local_tick": 381,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 163,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 413,
+      "local_tick": 383,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 164,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 416,
+      "local_tick": 386,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 165,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 418,
+      "local_tick": 388,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 166,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 421,
+      "local_tick": 391,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 167,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 423,
+      "local_tick": 393,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 168,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 425,
+      "local_tick": 395,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 169,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 428,
+      "local_tick": 398,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 170,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 430,
+      "local_tick": 400,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 171,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 433,
+      "local_tick": 403,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 172,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 435,
+      "local_tick": 405,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 173,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 438,
+      "local_tick": 408,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 174,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 440,
+      "local_tick": 410,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 175,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 442,
+      "local_tick": 412,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 176,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 445,
+      "local_tick": 415,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 177,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 447,
+      "local_tick": 417,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 178,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 450,
+      "local_tick": 420,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 179,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 452,
+      "local_tick": 422,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 180,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 455,
+      "local_tick": 425,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 181,
+      "shot": "rub",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 457,
+      "local_tick": 427,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 182,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 458,
+      "local_tick": 428,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 183,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 463,
+      "local_tick": 433,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 184,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 467,
+      "local_tick": 437,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 185,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 472,
+      "local_tick": 442,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 186,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 477,
+      "local_tick": 447,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 187,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 482,
+      "local_tick": 452,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 188,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 486,
+      "local_tick": 456,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 189,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 491,
+      "local_tick": 461,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 190,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 496,
+      "local_tick": 466,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 191,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 501,
+      "local_tick": 471,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 192,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 505,
+      "local_tick": 475,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 193,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 510,
+      "local_tick": 480,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 194,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 515,
+      "local_tick": 485,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 195,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 520,
+      "local_tick": 490,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 196,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 524,
+      "local_tick": 494,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 197,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 529,
+      "local_tick": 499,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 198,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 534,
+      "local_tick": 504,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 199,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 539,
+      "local_tick": 509,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 200,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 543,
+      "local_tick": 513,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 201,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 548,
+      "local_tick": 518,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 202,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 553,
+      "local_tick": 523,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 203,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 557,
+      "local_tick": 527,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 204,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 562,
+      "local_tick": 532,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 205,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 567,
+      "local_tick": 537,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 206,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 572,
+      "local_tick": 542,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 207,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 576,
+      "local_tick": 546,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 208,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 581,
+      "local_tick": 551,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 209,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 586,
+      "local_tick": 556,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 210,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 591,
+      "local_tick": 561,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 211,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 595,
+      "local_tick": 565,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 212,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 600,
+      "local_tick": 570,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 213,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 605,
+      "local_tick": 575,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 214,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 610,
+      "local_tick": 580,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 215,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 614,
+      "local_tick": 584,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 216,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 619,
+      "local_tick": 589,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 217,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 624,
+      "local_tick": 594,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 218,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 628,
+      "local_tick": 598,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 219,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 633,
+      "local_tick": 603,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 220,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 638,
+      "local_tick": 608,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 221,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 643,
+      "local_tick": 613,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 222,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 647,
+      "local_tick": 617,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 223,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 652,
+      "local_tick": 622,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 224,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 657,
+      "local_tick": 627,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 225,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 662,
+      "local_tick": 632,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 226,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 666,
+      "local_tick": 636,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 227,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 671,
+      "local_tick": 641,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 228,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 676,
+      "local_tick": 646,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 229,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 681,
+      "local_tick": 651,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 230,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 685,
+      "local_tick": 655,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 231,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 690,
+      "local_tick": 660,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 232,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 695,
+      "local_tick": 665,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 233,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 700,
+      "local_tick": 670,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 234,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 704,
+      "local_tick": 674,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 235,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 709,
+      "local_tick": 679,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 236,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 714,
+      "local_tick": 684,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 237,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 718,
+      "local_tick": 688,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 238,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 723,
+      "local_tick": 693,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 239,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 728,
+      "local_tick": 698,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 240,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 733,
+      "local_tick": 703,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 241,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 737,
+      "local_tick": 707,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 242,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 742,
+      "local_tick": 712,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 243,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 747,
+      "local_tick": 717,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 244,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 752,
+      "local_tick": 722,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 245,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 756,
+      "local_tick": 726,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 246,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 761,
+      "local_tick": 731,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 247,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 766,
+      "local_tick": 736,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 248,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 771,
+      "local_tick": 741,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 249,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 775,
+      "local_tick": 745,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 250,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 780,
+      "local_tick": 750,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 251,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 785,
+      "local_tick": 755,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 252,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 789,
+      "local_tick": 759,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 253,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 794,
+      "local_tick": 764,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 254,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 799,
+      "local_tick": 769,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 255,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 804,
+      "local_tick": 774,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 256,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 808,
+      "local_tick": 778,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 257,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 813,
+      "local_tick": 783,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 258,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 818,
+      "local_tick": 788,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 259,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 823,
+      "local_tick": 793,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 260,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 827,
+      "local_tick": 797,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 261,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 832,
+      "local_tick": 802,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 262,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 837,
+      "local_tick": 807,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 263,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 842,
+      "local_tick": 812,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 264,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 846,
+      "local_tick": 816,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 265,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 851,
+      "local_tick": 821,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 266,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 856,
+      "local_tick": 826,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 267,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 861,
+      "local_tick": 831,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 268,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 865,
+      "local_tick": 835,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 269,
+      "shot": "turn",
+      "event": 0,
+      "seat": 0,
+      "round": 0,
+      "tick": 870,
+      "local_tick": 840,
+      "target_tile": "/World/MahjongTiles/Wall0_S13_L1"
+    },
+    {
+      "film_frame": 270,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1336,
+      "local_tick": 406,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 271,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1341,
+      "local_tick": 411,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 272,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1346,
+      "local_tick": 416,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 273,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1352,
+      "local_tick": 422,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 274,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1357,
+      "local_tick": 427,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 275,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1362,
+      "local_tick": 432,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 276,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1367,
+      "local_tick": 437,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 277,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1373,
+      "local_tick": 443,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 278,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1378,
+      "local_tick": 448,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 279,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1383,
+      "local_tick": 453,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 280,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1388,
+      "local_tick": 458,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 281,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1393,
+      "local_tick": 463,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 282,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1399,
+      "local_tick": 469,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 283,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1404,
+      "local_tick": 474,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 284,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1409,
+      "local_tick": 479,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 285,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1414,
+      "local_tick": 484,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 286,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1420,
+      "local_tick": 490,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 287,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1425,
+      "local_tick": 495,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 288,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1430,
+      "local_tick": 500,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 289,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1435,
+      "local_tick": 505,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 290,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1440,
+      "local_tick": 510,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 291,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1446,
+      "local_tick": 516,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 292,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1451,
+      "local_tick": 521,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 293,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1456,
+      "local_tick": 526,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 294,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1461,
+      "local_tick": 531,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 295,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1466,
+      "local_tick": 536,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 296,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1472,
+      "local_tick": 542,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 297,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1477,
+      "local_tick": 547,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 298,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1482,
+      "local_tick": 552,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 299,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1487,
+      "local_tick": 557,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 300,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1493,
+      "local_tick": 563,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 301,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1498,
+      "local_tick": 568,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 302,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1503,
+      "local_tick": 573,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 303,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1508,
+      "local_tick": 578,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 304,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1513,
+      "local_tick": 583,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 305,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1519,
+      "local_tick": 589,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 306,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1524,
+      "local_tick": 594,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 307,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1529,
+      "local_tick": 599,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 308,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1534,
+      "local_tick": 604,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 309,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1540,
+      "local_tick": 610,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 310,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1545,
+      "local_tick": 615,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 311,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1550,
+      "local_tick": 620,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 312,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1555,
+      "local_tick": 625,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 313,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1560,
+      "local_tick": 630,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 314,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1566,
+      "local_tick": 636,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 315,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1571,
+      "local_tick": 641,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 316,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1576,
+      "local_tick": 646,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 317,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1581,
+      "local_tick": 651,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 318,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1586,
+      "local_tick": 656,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 319,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1592,
+      "local_tick": 662,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 320,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1597,
+      "local_tick": 667,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 321,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1602,
+      "local_tick": 672,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 322,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1607,
+      "local_tick": 677,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 323,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1613,
+      "local_tick": 683,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 324,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1618,
+      "local_tick": 688,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 325,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1623,
+      "local_tick": 693,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 326,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1628,
+      "local_tick": 698,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 327,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1633,
+      "local_tick": 703,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 328,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1639,
+      "local_tick": 709,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 329,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1644,
+      "local_tick": 714,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 330,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1649,
+      "local_tick": 719,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 331,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1654,
+      "local_tick": 724,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 332,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1660,
+      "local_tick": 730,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 333,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1665,
+      "local_tick": 735,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 334,
+      "shot": "east",
+      "event": 1,
+      "seat": 1,
+      "round": 0,
+      "tick": 1670,
+      "local_tick": 740,
+      "target_tile": "/World/MahjongTiles/Wall1_S13_L1"
+    },
+    {
+      "film_frame": 335,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4712,
+      "local_tick": 72,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 336,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4714,
+      "local_tick": 74,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 337,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4716,
+      "local_tick": 76,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 338,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4718,
+      "local_tick": 78,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 339,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4720,
+      "local_tick": 80,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 340,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4722,
+      "local_tick": 82,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 341,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4724,
+      "local_tick": 84,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 342,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4727,
+      "local_tick": 87,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 343,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4729,
+      "local_tick": 89,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 344,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4731,
+      "local_tick": 91,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 345,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4733,
+      "local_tick": 93,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 346,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4735,
+      "local_tick": 95,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 347,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4737,
+      "local_tick": 97,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 348,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4739,
+      "local_tick": 99,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 349,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4741,
+      "local_tick": 101,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 350,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4743,
+      "local_tick": 103,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 351,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4745,
+      "local_tick": 105,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 352,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4747,
+      "local_tick": 107,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 353,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4749,
+      "local_tick": 109,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 354,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4751,
+      "local_tick": 111,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 355,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4754,
+      "local_tick": 114,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 356,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4756,
+      "local_tick": 116,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 357,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4758,
+      "local_tick": 118,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 358,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4760,
+      "local_tick": 120,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 359,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4762,
+      "local_tick": 122,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 360,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4764,
+      "local_tick": 124,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 361,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4766,
+      "local_tick": 126,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 362,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4768,
+      "local_tick": 128,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 363,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4770,
+      "local_tick": 130,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 364,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4772,
+      "local_tick": 132,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 365,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4774,
+      "local_tick": 134,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 366,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4776,
+      "local_tick": 136,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 367,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4778,
+      "local_tick": 138,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 368,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4781,
+      "local_tick": 141,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 369,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4783,
+      "local_tick": 143,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 370,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4785,
+      "local_tick": 145,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 371,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4787,
+      "local_tick": 147,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 372,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4789,
+      "local_tick": 149,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 373,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4791,
+      "local_tick": 151,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 374,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4793,
+      "local_tick": 153,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 375,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4795,
+      "local_tick": 155,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 376,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4797,
+      "local_tick": 157,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 377,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4799,
+      "local_tick": 159,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 378,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4801,
+      "local_tick": 161,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 379,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4803,
+      "local_tick": 163,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 380,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4806,
+      "local_tick": 166,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 381,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4808,
+      "local_tick": 168,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 382,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4810,
+      "local_tick": 170,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 383,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4812,
+      "local_tick": 172,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 384,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4814,
+      "local_tick": 174,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 385,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4816,
+      "local_tick": 176,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 386,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4818,
+      "local_tick": 178,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 387,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4820,
+      "local_tick": 180,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 388,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4822,
+      "local_tick": 182,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 389,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4824,
+      "local_tick": 184,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 390,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4826,
+      "local_tick": 186,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 391,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4828,
+      "local_tick": 188,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 392,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4830,
+      "local_tick": 190,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 393,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4833,
+      "local_tick": 193,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 394,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4835,
+      "local_tick": 195,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 395,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4837,
+      "local_tick": 197,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 396,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4839,
+      "local_tick": 199,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 397,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4841,
+      "local_tick": 201,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 398,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4843,
+      "local_tick": 203,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 399,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4845,
+      "local_tick": 205,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 400,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4847,
+      "local_tick": 207,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 401,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4849,
+      "local_tick": 209,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 402,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4851,
+      "local_tick": 211,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 403,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4853,
+      "local_tick": 213,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 404,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4855,
+      "local_tick": 215,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 405,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4857,
+      "local_tick": 217,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 406,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4860,
+      "local_tick": 220,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 407,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4862,
+      "local_tick": 222,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 408,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4864,
+      "local_tick": 224,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 409,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4866,
+      "local_tick": 226,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 410,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4868,
+      "local_tick": 228,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 411,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4870,
+      "local_tick": 230,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 412,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4872,
+      "local_tick": 232,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 413,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4874,
+      "local_tick": 234,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 414,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4876,
+      "local_tick": 236,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 415,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4878,
+      "local_tick": 238,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 416,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4880,
+      "local_tick": 240,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 417,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4882,
+      "local_tick": 242,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 418,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4884,
+      "local_tick": 244,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 419,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4887,
+      "local_tick": 247,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 420,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4889,
+      "local_tick": 249,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 421,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4891,
+      "local_tick": 251,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 422,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4893,
+      "local_tick": 253,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 423,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4895,
+      "local_tick": 255,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 424,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4897,
+      "local_tick": 257,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 425,
+      "shot": "lower",
+      "event": 6,
+      "seat": 2,
+      "round": 1,
+      "tick": 4899,
+      "local_tick": 259,
+      "target_tile": "/World/MahjongTiles/Wall2_S13_L0"
+    },
+    {
+      "film_frame": 426,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8735,
+      "local_tick": 385,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 427,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8738,
+      "local_tick": 388,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 428,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8741,
+      "local_tick": 391,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 429,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8744,
+      "local_tick": 394,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 430,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8748,
+      "local_tick": 398,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 431,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8751,
+      "local_tick": 401,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 432,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8754,
+      "local_tick": 404,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 433,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8757,
+      "local_tick": 407,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 434,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8760,
+      "local_tick": 410,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 435,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8763,
+      "local_tick": 413,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 436,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8767,
+      "local_tick": 417,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 437,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8770,
+      "local_tick": 420,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 438,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8773,
+      "local_tick": 423,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 439,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8776,
+      "local_tick": 426,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 440,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8779,
+      "local_tick": 429,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 441,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8782,
+      "local_tick": 432,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 442,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8786,
+      "local_tick": 436,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 443,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8789,
+      "local_tick": 439,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 444,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8792,
+      "local_tick": 442,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 445,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8795,
+      "local_tick": 445,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 446,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8798,
+      "local_tick": 448,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 447,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8801,
+      "local_tick": 451,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 448,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8804,
+      "local_tick": 454,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 449,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8808,
+      "local_tick": 458,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 450,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8811,
+      "local_tick": 461,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 451,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8814,
+      "local_tick": 464,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 452,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8817,
+      "local_tick": 467,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 453,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8820,
+      "local_tick": 470,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 454,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8823,
+      "local_tick": 473,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 455,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8827,
+      "local_tick": 477,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 456,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8830,
+      "local_tick": 480,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 457,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8833,
+      "local_tick": 483,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 458,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8836,
+      "local_tick": 486,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 459,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8839,
+      "local_tick": 489,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 460,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8842,
+      "local_tick": 492,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 461,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8846,
+      "local_tick": 496,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 462,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8849,
+      "local_tick": 499,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 463,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8852,
+      "local_tick": 502,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 464,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8855,
+      "local_tick": 505,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 465,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8858,
+      "local_tick": 508,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 466,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8861,
+      "local_tick": 511,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 467,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8864,
+      "local_tick": 514,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 468,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8868,
+      "local_tick": 518,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 469,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8871,
+      "local_tick": 521,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 470,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8874,
+      "local_tick": 524,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 471,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8877,
+      "local_tick": 527,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 472,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8880,
+      "local_tick": 530,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 473,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8883,
+      "local_tick": 533,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 474,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8887,
+      "local_tick": 537,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 475,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8890,
+      "local_tick": 540,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 476,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8893,
+      "local_tick": 543,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 477,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8896,
+      "local_tick": 546,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 478,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8899,
+      "local_tick": 549,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 479,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8902,
+      "local_tick": 552,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 480,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8905,
+      "local_tick": 555,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 481,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8909,
+      "local_tick": 559,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 482,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8912,
+      "local_tick": 562,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 483,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8915,
+      "local_tick": 565,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 484,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8918,
+      "local_tick": 568,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 485,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8921,
+      "local_tick": 571,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 486,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8924,
+      "local_tick": 574,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 487,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8928,
+      "local_tick": 578,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 488,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8931,
+      "local_tick": 581,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 489,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8934,
+      "local_tick": 584,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 490,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8937,
+      "local_tick": 587,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 491,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8940,
+      "local_tick": 590,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 492,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8943,
+      "local_tick": 593,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 493,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8947,
+      "local_tick": 597,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 494,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8950,
+      "local_tick": 600,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 495,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8953,
+      "local_tick": 603,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 496,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8956,
+      "local_tick": 606,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 497,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8959,
+      "local_tick": 609,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 498,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8962,
+      "local_tick": 612,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 499,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8965,
+      "local_tick": 615,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 500,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8969,
+      "local_tick": 619,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 501,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8972,
+      "local_tick": 622,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 502,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8975,
+      "local_tick": 625,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 503,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8978,
+      "local_tick": 628,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 504,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8981,
+      "local_tick": 631,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 505,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8984,
+      "local_tick": 634,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 506,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8988,
+      "local_tick": 638,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 507,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8991,
+      "local_tick": 641,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 508,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8994,
+      "local_tick": 644,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 509,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 8997,
+      "local_tick": 647,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 510,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 9000,
+      "local_tick": 650,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 511,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 9003,
+      "local_tick": 653,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 512,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 9007,
+      "local_tick": 657,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 513,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 9010,
+      "local_tick": 660,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 514,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 9013,
+      "local_tick": 663,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 515,
+      "shot": "west",
+      "event": 11,
+      "seat": 3,
+      "round": 2,
+      "tick": 9016,
+      "local_tick": 666,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L1"
+    },
+    {
+      "film_frame": 516,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 10953,
+      "local_tick": 188,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 517,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 10956,
+      "local_tick": 191,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 518,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 10958,
+      "local_tick": 193,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 519,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 10961,
+      "local_tick": 196,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 520,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 10964,
+      "local_tick": 199,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 521,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 10966,
+      "local_tick": 201,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 522,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 10969,
+      "local_tick": 204,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 523,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 10971,
+      "local_tick": 206,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 524,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 10974,
+      "local_tick": 209,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 525,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 10977,
+      "local_tick": 212,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 526,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 10979,
+      "local_tick": 214,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 527,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 10982,
+      "local_tick": 217,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 528,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 10985,
+      "local_tick": 220,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 529,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 10987,
+      "local_tick": 222,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 530,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 10990,
+      "local_tick": 225,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 531,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 10993,
+      "local_tick": 228,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 532,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 10995,
+      "local_tick": 230,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 533,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 10998,
+      "local_tick": 233,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 534,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11000,
+      "local_tick": 235,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 535,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11003,
+      "local_tick": 238,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 536,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11006,
+      "local_tick": 241,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 537,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11008,
+      "local_tick": 243,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 538,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11011,
+      "local_tick": 246,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 539,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11014,
+      "local_tick": 249,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 540,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11016,
+      "local_tick": 251,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 541,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11019,
+      "local_tick": 254,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 542,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11021,
+      "local_tick": 256,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 543,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11024,
+      "local_tick": 259,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 544,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11027,
+      "local_tick": 262,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 545,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11029,
+      "local_tick": 264,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 546,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11032,
+      "local_tick": 267,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 547,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11035,
+      "local_tick": 270,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 548,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11037,
+      "local_tick": 272,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 549,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11040,
+      "local_tick": 275,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 550,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11043,
+      "local_tick": 278,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 551,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11045,
+      "local_tick": 280,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 552,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11048,
+      "local_tick": 283,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 553,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11050,
+      "local_tick": 285,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 554,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11053,
+      "local_tick": 288,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 555,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11056,
+      "local_tick": 291,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 556,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11058,
+      "local_tick": 293,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 557,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11061,
+      "local_tick": 296,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 558,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11064,
+      "local_tick": 299,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 559,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11066,
+      "local_tick": 301,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 560,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11069,
+      "local_tick": 304,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 561,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11071,
+      "local_tick": 306,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 562,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11074,
+      "local_tick": 309,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 563,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11077,
+      "local_tick": 312,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 564,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11079,
+      "local_tick": 314,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 565,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11082,
+      "local_tick": 317,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 566,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11085,
+      "local_tick": 320,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 567,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11087,
+      "local_tick": 322,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 568,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11090,
+      "local_tick": 325,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 569,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11093,
+      "local_tick": 328,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 570,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11095,
+      "local_tick": 330,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 571,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11098,
+      "local_tick": 333,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 572,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11100,
+      "local_tick": 335,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 573,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11103,
+      "local_tick": 338,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 574,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11106,
+      "local_tick": 341,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 575,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11108,
+      "local_tick": 343,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 576,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11111,
+      "local_tick": 346,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 577,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11114,
+      "local_tick": 349,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 578,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11116,
+      "local_tick": 351,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 579,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11119,
+      "local_tick": 354,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 580,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11122,
+      "local_tick": 357,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 581,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11124,
+      "local_tick": 359,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 582,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11127,
+      "local_tick": 362,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 583,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11129,
+      "local_tick": 364,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 584,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11132,
+      "local_tick": 367,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 585,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11135,
+      "local_tick": 370,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 586,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11137,
+      "local_tick": 372,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 587,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11140,
+      "local_tick": 375,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 588,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11143,
+      "local_tick": 378,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 589,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11145,
+      "local_tick": 380,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 590,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11148,
+      "local_tick": 383,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 591,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11151,
+      "local_tick": 386,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 592,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11153,
+      "local_tick": 388,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 593,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11156,
+      "local_tick": 391,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 594,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11158,
+      "local_tick": 393,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 595,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11161,
+      "local_tick": 396,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 596,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11164,
+      "local_tick": 399,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 597,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11166,
+      "local_tick": 401,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 598,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11169,
+      "local_tick": 404,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 599,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11172,
+      "local_tick": 407,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 600,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11174,
+      "local_tick": 409,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 601,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11177,
+      "local_tick": 412,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 602,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11179,
+      "local_tick": 414,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 603,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11182,
+      "local_tick": 417,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 604,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11185,
+      "local_tick": 420,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 605,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11187,
+      "local_tick": 422,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 606,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11190,
+      "local_tick": 425,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 607,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11193,
+      "local_tick": 428,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 608,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11195,
+      "local_tick": 430,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 609,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11198,
+      "local_tick": 433,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 610,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11201,
+      "local_tick": 436,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 611,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11203,
+      "local_tick": 438,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 612,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11206,
+      "local_tick": 441,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 613,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11208,
+      "local_tick": 443,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 614,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11211,
+      "local_tick": 446,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 615,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11214,
+      "local_tick": 449,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 616,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11216,
+      "local_tick": 451,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 617,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11219,
+      "local_tick": 454,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 618,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11222,
+      "local_tick": 457,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 619,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11224,
+      "local_tick": 459,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 620,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11227,
+      "local_tick": 462,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 621,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11229,
+      "local_tick": 464,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 622,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11232,
+      "local_tick": 467,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 623,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11235,
+      "local_tick": 470,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 624,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11237,
+      "local_tick": 472,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 625,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11240,
+      "local_tick": 475,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 626,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11243,
+      "local_tick": 478,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 627,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11245,
+      "local_tick": 480,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 628,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11248,
+      "local_tick": 483,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 629,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11251,
+      "local_tick": 486,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 630,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11253,
+      "local_tick": 488,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 631,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11256,
+      "local_tick": 491,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 632,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11258,
+      "local_tick": 493,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 633,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11261,
+      "local_tick": 496,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 634,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11264,
+      "local_tick": 499,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 635,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11266,
+      "local_tick": 501,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 636,
+      "shot": "line",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11269,
+      "local_tick": 504,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 637,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11269,
+      "local_tick": 504,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 638,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11270,
+      "local_tick": 505,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 639,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11270,
+      "local_tick": 505,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 640,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11271,
+      "local_tick": 506,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 641,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11271,
+      "local_tick": 506,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 642,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11272,
+      "local_tick": 507,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 643,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11272,
+      "local_tick": 507,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 644,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11273,
+      "local_tick": 508,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 645,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11273,
+      "local_tick": 508,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 646,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11274,
+      "local_tick": 509,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 647,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11274,
+      "local_tick": 509,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 648,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11275,
+      "local_tick": 510,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 649,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11275,
+      "local_tick": 510,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 650,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11276,
+      "local_tick": 511,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 651,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11276,
+      "local_tick": 511,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 652,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11277,
+      "local_tick": 512,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 653,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11277,
+      "local_tick": 512,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 654,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11278,
+      "local_tick": 513,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 655,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11278,
+      "local_tick": 513,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 656,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11279,
+      "local_tick": 514,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 657,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11279,
+      "local_tick": 514,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 658,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11280,
+      "local_tick": 515,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 659,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11280,
+      "local_tick": 515,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 660,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11281,
+      "local_tick": 516,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 661,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11281,
+      "local_tick": 516,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 662,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11282,
+      "local_tick": 517,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 663,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11282,
+      "local_tick": 517,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 664,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11283,
+      "local_tick": 518,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 665,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11283,
+      "local_tick": 518,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 666,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11284,
+      "local_tick": 519,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 667,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11284,
+      "local_tick": 519,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 668,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11285,
+      "local_tick": 520,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 669,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11285,
+      "local_tick": 520,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 670,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11286,
+      "local_tick": 521,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 671,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11286,
+      "local_tick": 521,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 672,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11287,
+      "local_tick": 522,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 673,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11287,
+      "local_tick": 522,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 674,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11288,
+      "local_tick": 523,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 675,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11288,
+      "local_tick": 523,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 676,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11289,
+      "local_tick": 524,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 677,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11289,
+      "local_tick": 524,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 678,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11290,
+      "local_tick": 525,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 679,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11291,
+      "local_tick": 526,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 680,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11291,
+      "local_tick": 526,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 681,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11292,
+      "local_tick": 527,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 682,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11292,
+      "local_tick": 527,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 683,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11293,
+      "local_tick": 528,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 684,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11293,
+      "local_tick": 528,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 685,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11294,
+      "local_tick": 529,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 686,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11294,
+      "local_tick": 529,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 687,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11295,
+      "local_tick": 530,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 688,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11295,
+      "local_tick": 530,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 689,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11296,
+      "local_tick": 531,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 690,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11296,
+      "local_tick": 531,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 691,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11297,
+      "local_tick": 532,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 692,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11297,
+      "local_tick": 532,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 693,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11298,
+      "local_tick": 533,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 694,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11298,
+      "local_tick": 533,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 695,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11299,
+      "local_tick": 534,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 696,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11299,
+      "local_tick": 534,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 697,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11300,
+      "local_tick": 535,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 698,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11300,
+      "local_tick": 535,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 699,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11301,
+      "local_tick": 536,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 700,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11301,
+      "local_tick": 536,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 701,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11302,
+      "local_tick": 537,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 702,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11302,
+      "local_tick": 537,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 703,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11303,
+      "local_tick": 538,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 704,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11303,
+      "local_tick": 538,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 705,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11304,
+      "local_tick": 539,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 706,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11304,
+      "local_tick": 539,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 707,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11305,
+      "local_tick": 540,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 708,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11305,
+      "local_tick": 540,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 709,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11306,
+      "local_tick": 541,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 710,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11306,
+      "local_tick": 541,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 711,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11307,
+      "local_tick": 542,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 712,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11307,
+      "local_tick": 542,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 713,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11308,
+      "local_tick": 543,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 714,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11308,
+      "local_tick": 543,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 715,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11309,
+      "local_tick": 544,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 716,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11309,
+      "local_tick": 544,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 717,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11310,
+      "local_tick": 545,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 718,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11310,
+      "local_tick": 545,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    },
+    {
+      "film_frame": 719,
+      "shot": "rise",
+      "event": 15,
+      "seat": 3,
+      "round": 3,
+      "tick": 11311,
+      "local_tick": 546,
+      "target_tile": "/World/MahjongTiles/Wall3_S12_L0"
+    }
+  ]
+}

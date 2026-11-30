@@ -1,0 +1,31 @@
+{
+  "pilot": false,
+  "duration_s": 18.0,
+  "fps": 30,
+  "resolution": [
+    1280,
+    720
+  ],
+  "render_mode": "realtime",
+  "num_robots": 4,
+  "num_tiles": 144,
+  "tiles_flipped_white_up": 4,
+  "tiles_out_of_bounds": 0,
+  "tile_z_min_m": 0.8355,
+  "tile_z_max_m": 0.8555,
+  "frames_main": 540,
+  "frames_slomo1": 150,
+  "frames_slomo2": 150,
+  "total_video_duration_s": 28.0,
+  "wall_time_s": 307.7,
+  "diagnostics": {
+    "drop_l_m": 0.10632159331157698,
+    "drop_r_m": 0.10632164734889082,
+    "fwd_l_m": 0.17362841853219263,
+    "fwd_r_m": 0.17202916571476395,
+    "min_pairwise_hand_sep_m": 0.15179948424746917,
+    "max_ik_pos_err_m": 8.664536480326526e-07,
+    "max_ik_rot_err_rad": 2.9865836938882235e-05
+  },
+  "video": "media/revotron_mahjong_demo.mp4"
+}

@@ -1,0 +1,16 @@
+{
+  "optical_contact_model": "ClosedMeshDepth_240x320_watertight_engraved_zhong + RevoTacExRgbAdapter + RevoCurvedHydroShearAdapter",
+  "robot_usd": "assets/robots/revotron/brainco_mt/runtime/revotron_mt_newlook_fisheye.usd",
+  "robot_usd_sha256": "139502ac79520c784404cd0d0b900a3a4f64918594ca78e2f6ac2792e501d7d7",
+  "zhong_mesh_sha256": "e761a898b81e422d09b6df7140fd50f15c9cbd08ebd91ec0009ba21391efc84d",
+  "n_ticks_60hz": 360,
+  "n_frames_24fps": 144,
+  "ik_max_left_err_mm": 3.671,
+  "ik_max_right_err_mm": 0.149,
+  "ik_max_j67_left_deg": 76.06,
+  "ik_max_j67_right_deg": 58.16,
+  "peak_depth_mm": 1.447,
+  "peak_active_pixels": 26444,
+  "peak_marker_disp_mm": 1.817,
+  "peak_marker_shear_mm": 1.7423
+}
